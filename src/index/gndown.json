@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 11:08:25",
+ "updated_at": "2026-12-19 19:14:42",
  "items": [
   {
    "title": "静读天下APP v11.0(1100003) 免广告付费专业版",
@@ -82,8 +82,28 @@
    "date": "2026-12-19"
   },
   {
+   "title": "Optimizer(免费系统优化工具) v18.1 中文绿色版",
+   "url": "https://www.gndown.com/1911.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "OCCT(烤鸡测试软件) v18.0.3 SUPPORTER 多语便携版",
+   "url": "https://www.gndown.com/662.html",
+   "date": "2026-12-19"
+  },
+  {
    "title": "Notepad5(轻量级文本编辑器) v26.27.6392 中文绿色版",
    "url": "https://www.gndown.com/2596.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Notepad3(开源文本编辑器) v7.26.1218.1 断剑留痕绿色版",
+   "url": "https://www.gndown.com/2011.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Motrix(aria2内核多线程下载工具) v2.7.1 中文绿色版",
+   "url": "https://www.gndown.com/2676.html",
    "date": "2026-12-19"
   },
   {
@@ -137,6 +157,11 @@
    "date": "2026-12-19"
   },
   {
+   "title": "EmEditor(Windows文本编辑器) v26.5.1 多语便携版 & 安装版",
+   "url": "https://www.gndown.com/504.html",
+   "date": "2026-12-19"
+  },
+  {
    "title": "Edge WebView2运行库 v159.0.4402.72 精简安装版",
    "url": "https://www.gndown.com/14476.html",
    "date": "2026-12-19"
@@ -179,6 +204,31 @@
   {
    "title": "Advanced Installer(MSI安装包制作工具) v24.3.0 中文直装版",
    "url": "https://www.gndown.com/687.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Adobe全系列安装版下载 官方原版&补丁(12.19更新2款Adobe软件)",
+   "url": "https://www.gndown.com/11177.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Adobe Substance 3D Designer(简称Ds直装版) v16.1.2 中文直装版",
+   "url": "https://www.gndown.com/7335.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Adobe Premiere Elements(PR简化版) 2027 v27.1 中文直装版",
+   "url": "https://www.gndown.com/6556.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Adobe Photoshop Elements(PS简化版) 2027 v27.1 中文直装版",
+   "url": "https://www.gndown.com/6548.html",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Adobe Photoshop 2027(PS2027直装版) v28.1.0.12 中文直装版",
+   "url": "https://www.gndown.com/7351.html",
    "date": "2026-12-19"
   },
   {
@@ -444,11 +494,6 @@
   {
    "title": "Adobe Substance 3D Sampler(简称Sa直装版) v6.1.1 中文直装版",
    "url": "https://www.gndown.com/7323.html",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Adobe Substance 3D Designer(简称Ds直装版) v16.1.1 中文直装版",
-   "url": "https://www.gndown.com/7335.html",
    "date": "2026-12-18"
   },
   {
@@ -752,11 +797,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "EmEditor(Windows文本编辑器) v26.5.0 多语便携版 & 安装版",
-   "url": "https://www.gndown.com/504.html",
-   "date": "2026-12-16"
-  },
-  {
    "title": "Electerm(跨平台SSH桌面终端) v6.6.6 中文绿色版",
    "url": "https://www.gndown.com/1713.html",
    "date": "2026-12-16"
@@ -867,11 +907,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Optimizer(免费系统优化工具) v17.5 中文绿色版",
-   "url": "https://www.gndown.com/1911.html",
-   "date": "2026-12-15"
-  },
-  {
    "title": "OncePower(文件重命名工具) v4.0.0 中文绿色版",
    "url": "https://www.gndown.com/12439.html",
    "date": "2026-12-15"
@@ -879,11 +914,6 @@
   {
    "title": "Office专业增强版2024(中文直装版)x64 v16.0.17932.21222 12月版",
    "url": "https://www.gndown.com/4256.html",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "OCCT(烤鸡测试软件) v18.0.2 SUPPORTER 多语便携版",
-   "url": "https://www.gndown.com/662.html",
    "date": "2026-12-15"
   },
   {
@@ -909,11 +939,6 @@
   {
    "title": "Mozilla Firefox(火狐浏览器) v162.0.1 官方正式版",
    "url": "https://www.gndown.com/499.html",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Motrix(aria2内核多线程下载工具) v2.6.1 中文绿色版",
-   "url": "https://www.gndown.com/2676.html",
    "date": "2026-12-15"
   },
   {
@@ -1514,16 +1539,6 @@
   {
    "title": "CoolUtils PDF Combine(PDF合并工具) Pro v4.2.0.220 多语便携版",
    "url": "https://www.gndown.com/8843.html",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Adobe全系列安装版下载 官方原版&补丁(12.10更新6款Adobe软件)",
-   "url": "https://www.gndown.com/11177.html",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Adobe Photoshop 2027(PS2027直装版) v28.0.1.8 中文直装版",
-   "url": "https://www.gndown.com/7351.html",
    "date": "2026-12-10"
   },
   {
@@ -2754,11 +2769,6 @@
   {
    "title": "PDFsam Basic(PDF页面处理工具) v6.0.11 中文绿色版",
    "url": "https://www.gndown.com/1961.html",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Notepad3(开源文本编辑器) v7.26.1119.1 断剑留痕绿色版",
-   "url": "https://www.gndown.com/2011.html",
    "date": "2026-11-20"
   },
   {
