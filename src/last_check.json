@@ -1,22 +1,21 @@
 {
-  "checked_at": "2026-12-19 05:26:43",
+  "checked_at": "2026-12-19 11:08:25",
   "checked_at_tz": "Asia/Shanghai",
   "keywords": [
     "CorelDRAW"
   ],
-  "new_total": 0,
+  "new_total": 3,
   "pushed": false,
-  "message": "无更新（1/3 个源抓取失败：小刀娱乐网-绿色软件）",
+  "message": "有更新！2 条新发布，1 条内容更新（未配置推送密钥，未推送）",
   "all_sources_failed": false,
-  "failed_sources": [
-    "小刀娱乐网-绿色软件"
-  ],
+  "failed_sources": [],
   "sources": {
     "x6d-green": {
       "name": "小刀娱乐网-绿色软件",
-      "error": "站内搜索全部失败: 所有抓取通道均失败: 直连: Response ended prematurely；代理 api.allorigins.win: HTTP 522；代理 api.codetabs.com: HTTP 521；代理 cors.eu.org: HTTP 429；jina: HTTP 422",
-      "fail_streak": 60,
-      "kept_seen": 10
+      "fetched": 17,
+      "matched": 11,
+      "new": 3,
+      "seen_total": 12
     },
     "423down": {
       "name": "423down",
