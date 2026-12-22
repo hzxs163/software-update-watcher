@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 07:55:33",
+ "updated_at": "2026-12-22 12:54:01",
  "items": [
   {
    "title": "火狐浏览器(SkyKakapo)tete009 Firefox v162.0.2 多语便携版",
@@ -17,7 +17,12 @@
    "date": "2026-12-22"
   },
   {
-   "title": "WindowTabs(给窗口增加多页标签工具) 2026.12.22 中文绿色版",
+   "title": "bkViewer小巧精悍数码照片浏览器 v9.3 中文绿色版",
+   "url": "https://www.gndown.com/958.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "WindowTabs(给窗口增加多页标签工具) 2026.12.22.1 中文绿色版",
    "url": "https://www.gndown.com/3876.html",
    "date": "2026-12-22"
   },
@@ -29,6 +34,11 @@
   {
    "title": "Syncovery(文件同步备份工具) v12.12.5.131 中文高级版",
    "url": "https://www.gndown.com/12339.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Screenpresso(屏幕录像软件) Pro v2.4.10.0 多语便携版 & 安装版",
+   "url": "https://www.gndown.com/2335.html",
    "date": "2026-12-22"
   },
   {
@@ -62,13 +72,28 @@
    "date": "2026-12-22"
   },
   {
+   "title": "MKVToolNix(MKV封装工具) v104.0.211 多语便携版",
+   "url": "https://www.gndown.com/673.html",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Lucas Chess R(免费国际象棋程序) v6.3.2 中文绿色版",
    "url": "https://www.gndown.com/2573.html",
    "date": "2026-12-22"
   },
   {
+   "title": "Jetbrains WebStorm(JavaScript集成开发环境) 2026.3.2 中文直装版",
+   "url": "https://www.gndown.com/380.html",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Jetbrains IntelliJ IDEA(Java集成开发环境) 2026.3.2 中文直装版",
    "url": "https://www.gndown.com/484.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "JetBrains PhpStorm(PHP集成开发工具) 2026.3.2 中文直装版",
+   "url": "https://www.gndown.com/651.html",
    "date": "2026-12-22"
   },
   {
@@ -102,13 +127,53 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Everything(文件搜索工具) v1.4.1.1032 / 1.5.0.1427b 多语便携版",
+   "url": "https://www.gndown.com/1116.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Electerm(跨平台SSH桌面终端) v6.8.6 中文绿色版",
+   "url": "https://www.gndown.com/1713.html",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Edge WebView2运行库 v159.0.4402.78 精简安装版",
    "url": "https://www.gndown.com/14476.html",
    "date": "2026-12-22"
   },
   {
+   "title": "EZ Meta Tag Editor(音频标签编辑器) v14.1.0.1 多语便携版",
+   "url": "https://www.gndown.com/7065.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "EZ CD Audio Converter(音频转换) v14.1.0.1 多语便携版",
+   "url": "https://www.gndown.com/991.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Boris FX VEGAS(视频剪辑软件) Pro v2027.0.2.95 中文特别版",
+   "url": "https://www.gndown.com/2891.html",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Bandizip(压缩文件管理工具) v8.04 Build 95921 Beta3",
    "url": "https://www.gndown.com/513.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Avidemux(视频无损剪辑器) v2.8.1 / 2.8.2.261213 多语便携版",
+   "url": "https://www.gndown.com/1488.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AnyToISO(光盘镜像处理工具) v4.0.1.802 多语便携版",
+   "url": "https://www.gndown.com/5873.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "1DM+安卓版(安卓手机下载管理工具) v21.0 修改版",
+   "url": "https://www.gndown.com/11577.html",
    "date": "2026-12-22"
   },
   {
@@ -1197,11 +1262,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Electerm(跨平台SSH桌面终端) v6.6.6 中文绿色版",
-   "url": "https://www.gndown.com/1713.html",
-   "date": "2026-12-16"
-  },
-  {
    "title": "EF Commander(强大文件管理器) v26.12 多语便携版",
    "url": "https://www.gndown.com/3189.html",
    "date": "2026-12-16"
@@ -1254,11 +1314,6 @@
   {
    "title": "foobar2000(高品质音频播放器) v2.26.4 汉化便携版",
    "url": "https://www.gndown.com/3489.html",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "bkViewer小巧精悍数码照片浏览器 v9.2b 中文绿色版",
-   "url": "https://www.gndown.com/958.html",
    "date": "2026-12-15"
   },
   {
@@ -1332,11 +1387,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Everything(文件搜索工具) v1.4.1.1032 / 1.5.0.1426b 多语便携版",
-   "url": "https://www.gndown.com/1116.html",
-   "date": "2026-12-15"
-  },
-  {
    "title": "DVDFab(DVD备份和制作软件) v13.0.7.4 多语便携版",
    "url": "https://www.gndown.com/4370.html",
    "date": "2026-12-15"
@@ -1397,11 +1447,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Screenpresso(截图屏幕录像软件) Pro v2.4.7.0 多语便携版",
-   "url": "https://www.gndown.com/2335.html",
-   "date": "2026-12-14"
-  },
-  {
    "title": "SD Maid SE安卓版(安卓系统清理器) v2.3.0-rc0 修改版",
    "url": "https://www.gndown.com/8067.html",
    "date": "2026-12-14"
@@ -1437,11 +1482,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "MKVToolNix(MKV封装工具) v104.0.202 多语便携版",
-   "url": "https://www.gndown.com/673.html",
-   "date": "2026-12-14"
-  },
-  {
    "title": "DU Meter(网络流量监控工具) v10.1.6010 中文直装版",
    "url": "https://www.gndown.com/8645.html",
    "date": "2026-12-14"
@@ -1449,11 +1489,6 @@
   {
    "title": "Balabolka(文本转语音工具) v2.15.0.926 多语便携版",
    "url": "https://www.gndown.com/1853.html",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Avidemux(视频无损剪辑器) v2.8.1 / 2.8.2.261206 多语便携版",
-   "url": "https://www.gndown.com/1488.html",
    "date": "2026-12-14"
   },
   {
@@ -1937,11 +1972,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "EZ CD Audio Converter(音频转换) v14.1.0.1 多语便携版",
-   "url": "https://www.gndown.com/991.html",
-   "date": "2026-12-09"
-  },
-  {
    "title": "Blender(免费开源3D建模工具) v5.3.1 中文绿色版",
    "url": "https://www.gndown.com/5969.html",
    "date": "2026-12-09"
@@ -2024,11 +2054,6 @@
   {
    "title": "Cyberlink ColorDirector(视频调色软件) 2026 v14.12.7130 极致版",
    "url": "https://www.gndown.com/7739.html",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "AnyToISO(光盘镜像处理工具) v4.0.0.801 多语便携版",
-   "url": "https://www.gndown.com/5873.html",
    "date": "2026-12-08"
   },
   {
@@ -2839,11 +2864,6 @@
   {
    "title": "DefenderUI(微软杀毒软件界面管理工具) Free v2.20 中文免费版",
    "url": "https://www.gndown.com/2110.html",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Boris FX VEGAS(视频剪辑软件) Pro v2027.0.1.56 中文特别版",
-   "url": "https://www.gndown.com/2891.html",
    "date": "2026-11-23"
   },
   {
@@ -3887,11 +3907,6 @@
    "date": "2026-10-26"
   },
   {
-   "title": "1DM+安卓版(安卓手机下载管理工具) v20.0 修改版",
-   "url": "https://www.gndown.com/11577.html",
-   "date": "2026-10-26"
-  },
-  {
    "title": "priPrinter Professional(虚拟打印机) v7.1.1.2631 中文直装版",
    "url": "https://www.gndown.com/5705.html",
    "date": "2026-10-25"
@@ -4392,11 +4407,6 @@
    "date": "2026-10-03"
   },
   {
-   "title": "Jetbrains WebStorm(JavaScript集成开发环境) 2026.2.3 中文直装版",
-   "url": "https://www.gndown.com/380.html",
-   "date": "2026-10-03"
-  },
-  {
    "title": "JetBrains RustRover(Rust语言集成开发环境) 2026.2.3 中文直装版",
    "url": "https://www.gndown.com/7121.html",
    "date": "2026-10-03"
@@ -4409,11 +4419,6 @@
   {
    "title": "JetBrains PyCharm(Python集成开发环境) 2026.2.3 中文直装版",
    "url": "https://www.gndown.com/3018.html",
-   "date": "2026-10-03"
-  },
-  {
-   "title": "JetBrains PhpStorm(PHP集成开发工具) 2026.2.3 中文直装版",
-   "url": "https://www.gndown.com/651.html",
    "date": "2026-10-03"
   },
   {
